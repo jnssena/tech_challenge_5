@@ -1,0 +1,5 @@
+FIAP - Datathon 2026
+
+link repositório GttHub: https://github.com/jnssena/datathon_2026
+link aplicação Streamlit: https://datathon2026-de3z548wekpb6hdlrbbenj.streamlit.app/
+link apresentação do projeto: https://www.youtube.com/watch?v=PdHfoJPaFbg

@@ -37,4 +37,4 @@ A aplicação foi deployada no Streamlit com três abas principais:
 
 ## Links
 - **Streamlit**: https://datathon2026-de3z548wekpb6hdlrbbenj.streamlit.app/
-- **Apresentação do Projeto**: <link do vídeo aqui>
+- **Apresentação do Projeto**: https://www.youtube.com/watch?v=PdHfoJPaFbg
